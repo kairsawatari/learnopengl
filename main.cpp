@@ -17,7 +17,7 @@ int main() {
 
 	//create window object
     	GLFWwindow *window = glfwCreateWindow(800, 600, "LearnOpenGL", NULL, NULL);
-    	if (window = NULL) {
+    	if (window == NULL) {
      	cout << "Failed to create GLFW window" << endl;
 	    	glfwTerminate();
    	    	return -1;
