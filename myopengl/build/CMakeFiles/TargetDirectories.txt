@@ -1,3 +1,0 @@
-/home/kylew/myopengl/build/CMakeFiles/app.dir
-/home/kylew/myopengl/build/CMakeFiles/edit_cache.dir
-/home/kylew/myopengl/build/CMakeFiles/rebuild_cache.dir
